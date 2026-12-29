@@ -1,0 +1,65 @@
+﻿Périphérique;Marquage;Entrée Linux;Fonction proposée;X-Plane;MSFS;Code MSFS
+Yoke;A;Bouton 1;Carte;sim/map/show_current;KEY_SHOW_VFRMAP;0
+Yoke;B;Bouton 2;Recentrer / cockpit;sim/view/3d_cockpit_cmnd_look;KEY_COCKPIT_RESET / KEY_CAMERACHASE_RESET;1
+Yoke;X;Bouton 3;Aérofreins;sim/flight_controls/speed_brakes_toggle;KEY_SPOILERS_TOGGLE;2
+Yoke;Y;Bouton 4;Pilote automatique;sim/autopilot/servos_toggle;KEY_AP_MASTER;3
+Yoke;LB;Bouton 5;Course VOR 1 −;sim/radios/obs1_down;KEY_VOR1_OBI_DEC;4
+Yoke;RB;Bouton 6;Course VOR 1 +;sim/radios/obs1_up;KEY_VOR1_OBI_INC;5
+Yoke;View;Bouton 7;Vue extérieure / changer de vue;sim/view/chase;KEY_VIEW_MODE;6
+Yoke;Share;Bouton 12;Réglages XP / journal de navigation MSFS;sim/operation/toggle_settings_window;KEY_SHOW_NAVLOG;11
+Yoke;Menu;Bouton 8;Pause;sim/operation/pause_toggle;KEY_PAUSE_TOGGLE;7
+Yoke;Xbox;Bouton 11;Menu XP / checklist MSFS;sim/operation/toggle_main_menu;CHECKLIST;10
+Yoke;B1;Bouton 9;Contrôle aérien;sim/operation/contact_atc;KEY_ATC;8
+Yoke;B2;Bouton 10;Freins maintenus;sim/flight_controls/brakes_regular;KEY_BRAKES;9
+Yoke;HAT1 ↑;Bouton 13;Hauteur de vue +;sim/general/up;KEY_COCKPIT_CAMERA_HEIGHT_INC_LOCKABLE;12
+Yoke;HAT1 →;Bouton 14;Sélecteur de cap +;sim/autopilot/heading_up;KEY_HEADING_BUG_INC;13
+Yoke;HAT1 ↓;Bouton 15;Hauteur de vue −;sim/general/down;KEY_COCKPIT_CAMERA_HEIGHT_DEC_LOCKABLE;14
+Yoke;HAT1 ←;Bouton 16;Sélecteur de cap −;sim/autopilot/heading_down;KEY_HEADING_BUG_DEC;15
+Yoke;HAT2 ↑;Bouton 17;Rentrer un cran de volets;sim/flight_controls/flaps_up;KEY_FLAPS_DECR;16
+Yoke;HAT2 →;Bouton 18;Train;sim/flight_controls/landing_gear_toggle;KEY_GEAR_TOGGLE;17
+Yoke;HAT2 ↓;Bouton 19;Sortir un cran de volets;sim/flight_controls/flaps_down;KEY_FLAPS_INCR;18
+Yoke;HAT2 ←;Bouton 20;Frein de stationnement;sim/flight_controls/park_brake_toggle;KEY_PARKING_BRAKES;19
+Yoke;POV1 ↑;POV1 ↑;Vue rapide ↑;sim/view/3d_cockpit_cmnd_look;KEY_CYCLE_PILOTVIEW_NEXT / KEY_CHASE_QUICKVIEW4;256
+Yoke;POV1 ↗;POV1 ↗;Vue oblique XP / POV natif MSFS;sim/view/right_45;;
+Yoke;POV1 →;POV1 →;Vue rapide →;sim/view/right_90;KEY_COCKPIT_QUICKVIEW3 / KEY_CHASE_QUICKVIEW1;257
+Yoke;POV1 ↘;POV1 ↘;Vue oblique XP / POV natif MSFS;sim/view/right_135;;
+Yoke;POV1 ↓;POV1 ↓;Vue rapide ↓;sim/view/back;KEY_CYCLE_PILOTVIEW_BACK / KEY_CHASE_QUICKVIEW2;258
+Yoke;POV1 ↙;POV1 ↙;Vue oblique XP / POV natif MSFS;sim/view/left_135;;
+Yoke;POV1 ←;POV1 ←;Vue rapide ←;sim/view/left_90;KEY_COCKPIT_QUICKVIEW4 / KEY_CHASE_QUICKVIEW3;259
+Yoke;POV1 ↖;POV1 ↖;Vue oblique XP / POV natif MSFS;sim/view/left_45;;
+Yoke;POV2 ↑;Bouton 21;Orienter la vue ↑;sim/general/hat_switch_up;KEY_COCKPIT_LOOK_UP / KEY_CHASE_LOOK_UP;20
+Yoke;POV2 ↗;Bouton 22;Panoramique XP / vue 1 MSFS;sim/general/hat_switch_up_right;CAMERA_USER_LOAD_1;21
+Yoke;POV2 →;Bouton 23;Orienter la vue →;sim/general/hat_switch_right;KEY_COCKPIT_LOOK_RIGHT / KEY_CHASE_LOOK_RIGHT;22
+Yoke;POV2 ↘;Bouton 24;Panoramique XP / vue 2 MSFS;sim/general/hat_switch_down_right;CAMERA_USER_LOAD_2;23
+Yoke;POV2 ↓;Bouton 25;Orienter la vue ↓;sim/general/hat_switch_down;KEY_COCKPIT_LOOK_DOWN / KEY_CHASE_LOOK_DOWN;24
+Yoke;POV2 ↙;Bouton 26;Panoramique XP / vue 3 MSFS;sim/general/hat_switch_down_left;CAMERA_USER_LOAD_3;25
+Yoke;POV2 ←;Bouton 27;Orienter la vue ←;sim/general/hat_switch_left;KEY_COCKPIT_LOOK_LEFT / KEY_CHASE_LOOK_LEFT;26
+Yoke;POV2 ↖;Bouton 28;Panoramique XP / vue 4 MSFS;sim/general/hat_switch_up_left;CAMERA_USER_LOAD_4;27
+Quadrant;B3;Bouton 1;Démarrage automatique;sim/operation/auto_start;KEY_ENGINE_AUTO_START;0
+Quadrant;B4;Bouton 2;Arrêt auto MSFS / coupure richesse XP;sim/engines/mixture_min;KEY_ENGINE_AUTO_SHUTDOWN;1
+Quadrant;B5;Bouton 3;Réchauffage carburateur;sim/engines/carb_heat_toggle;KEY_ANTI_ICE_TOGGLE;2
+Quadrant;B6;Bouton 4;Pompe carburant;sim/fuel/fuel_pumps_tog;KEY_FUEL_PUMP;3
+Quadrant;B7;Bouton 5;Magnétos BOTH;sim/magnetos/magnetos_both;KEY_MAGNETO_BOTH;4
+Quadrant;B8;Bouton 6;Démarreur;sim/engines/engage_starters;KEY_TOGGLE_STARTER1;5
+Quadrant;B9;Bouton 7;Réchauffage Pitot;sim/ice/pitot_heat0_tog;KEY_PITOT_HEAT_TOGGLE;6
+Quadrant;B10;Bouton 8;Feux de roulage;sim/lights/taxi_lights_toggle;KEY_TOGGLE_TAXI_LIGHTS;7
+Quadrant;B11;Bouton 9;Phares d’atterrissage;sim/lights/landing_lights_toggle;KEY_LANDING_LIGHTS_TOGGLE;8
+Quadrant;B12;Bouton 10;Feux de navigation;sim/lights/nav_lights_toggle;KEY_TOGGLE_NAV_LIGHTS;9
+Quadrant;Cran levier 1;Bouton 11;Vue mémorisée 5;sim/view/quick_look_5;CAMERA_USER_LOAD_5;10
+Quadrant;Cran levier 2;Bouton 12;Vue mémorisée 6;sim/view/quick_look_6;CAMERA_USER_LOAD_6;11
+Quadrant;Cran levier 3;Bouton 13;Vue mémorisée 7;sim/view/quick_look_7;CAMERA_USER_LOAD_7;12
+Quadrant;Cran levier 4;Bouton 14;Vue mémorisée 8;sim/view/quick_look_8;CAMERA_USER_LOAD_8;13
+Yoke;Roulis;ABS_X;Roulis;roll;KEY_AXIS_AILERONS_SET;1026
+Yoke;Tangage;ABS_Y;Tangage;ptch;KEY_AXIS_ELEVATOR_SET;1042
+Yoke;LT / RT;ABS_Z;Libre;;;
+Quadrant;Levier 1;ABS_X;Libre;;;
+Quadrant;Levier 2;ABS_RY;Libre;;;
+Quadrant;Levier 3;ABS_RZ;Libre;;;
+Quadrant;Levier 4;ABS_THROTTLE;Libre;;;
+Quadrant;Tirette noire;ABS_Y;Gaz;thro;KEY_THROTTLE_AXIS_SET_EX1;1042
+Quadrant;Tirette bleue;ABS_Z;Pas hélice;prop;KEY_AXIS_PROPELLER_SET;1058
+Quadrant;Tirette rouge;ABS_RX;Richesse;mixt;KEY_AXIS_MIXTURE_SET;770
+Quadrant;Trim;ABS_RUDDER;Trim de profondeur;elev_tr;KEY_AXIS_ELEV_TRIM_SET;530
+Rudder;Palonnier;ABS_Z;Direction;hdng;KEY_AXIS_RUDDER_SET;1058
+Rudder;Frein gauche;ABS_X;Frein gauche;lbrk;KEY_AXIS_LEFT_BRAKE_SET;1026
+Rudder;Frein droit;ABS_Y;Frein droit;rbrk;KEY_AXIS_RIGHT_BRAKE_SET;1042

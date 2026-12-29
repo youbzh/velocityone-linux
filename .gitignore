@@ -1,0 +1,6 @@
+*
+!.gitignore
+!README.md
+!audit.sh
+!velocityone.py
+!SEP.csv
